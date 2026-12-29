@@ -333,6 +333,8 @@ function makeVideo(slide, src) {
   v.playsInline = true;
   v.setAttribute('playsinline', '');
   v.loop = true;
+  v.muted = true; // من غير صوت عشان الأغنية تفضل شغالة
+  v.setAttribute('muted', '');
   v.style.cssText = 'width:100%;height:100%;object-fit:cover;display:block;pointer-events:none';
 
   const icon = document.createElement('span');
